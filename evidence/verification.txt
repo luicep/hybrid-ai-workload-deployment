@@ -1,0 +1,8 @@
+PASS: evidence integrity
+PASS: 228 WAV files and 228 receipt-named files counted
+PASS: 228 distinct recorded WAV hashes
+PASS: consistent 24 kHz sample rate
+PASS: individual receipt frame sum matches assembly
+PASS: duration recalculated from sample count
+PASS: alignment receipts report 228 groups
+PASS: approval limitations preserved

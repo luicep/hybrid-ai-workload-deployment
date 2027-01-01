@@ -1,0 +1,7 @@
+{
+  "receipt_count": 228,
+  "distinct_recorded_wav_hashes": 228,
+  "sample_frames": 332977920,
+  "seconds": 13874.08,
+  "scope": "Receipt arithmetic only; original physical WAVs not rehashed."
+}

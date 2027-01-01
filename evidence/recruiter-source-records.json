@@ -1,0 +1,15 @@
+{
+  "qualification": "Current-source summary retrieved December 31, 2026. Private original source remains preserved. These source fingerprints identify original Git blobs; source records and new receipt recalculations are different types of evidence.",
+  "source_git_blob_shas": {
+    "pinned_moss_only_readme": "53dd82c3bf6f1cf1b64b6a7b9f2866755b167ef1",
+    "current_architecture_readme": "9760166b80accda3fd3d289e51a2dba7abcd0162",
+    "local_measured_audio_handoff": "c577cb0df5313ff85a6553361a5613ef0130d125",
+    "production_checkpoint": "62a3dcbf4611a1e23f654e1a1d5da5d29107f34a"
+  },
+  "summary": [
+    "The pinned supported speech engine is MOSS. Existing cloud execution remains separate from the optional local measured delivery gateway. Paid compute needs explicit permission and remote termination is owner-operated.",
+    "The local MOSS resident worker tracks independent and continuation groups, certifies actual audio and reuses original source-bound measured interfaces. Cloud attempt/permission receipts must not be substituted for native local evidence.",
+    "Dec 26 owner terminal evidence: 48 source units, 2 groups, 8,284,800 PCM16 mono frames at 24 kHz = 345.2 seconds. Native physical certification and CPU CTC alignment passed for this exact short job; the audio catalog used matching WAV hashes. No new provider submission or full render by this gateway.",
+    "The 228-output recovery records are a separate collected workload. Receipt arithmetic is independently reproducible; full physical rehash and original remote provisioning history are not established by the collection."
+  ]
+}
